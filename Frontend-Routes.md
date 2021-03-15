@@ -1,0 +1,20 @@
+## Frontend Routes
++ `/`
+  + `VideoIndex`
+    + `VideoIndexItem`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/user/:userId`
+  + `ProfileComponent`
+  + `VideoIndex`
+    + `VideoIndexItem`
++ `/videos/:videoId`
+  + `VideoIndexItem`
+    + `CommentIndex`
+      + `CommentIndexItem`
++ `/videos/new`
+  + `VideoForm`
++ `/videos/:videoId/edit`
+  + `VideoForm`
