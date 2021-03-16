@@ -1,20 +1,23 @@
 ## Frontend Routes
-+ `/`
+* `/`
   + `VideoIndex`
     + `VideoIndexItem`
-+ `/login`
+* `/login`
   + `SessionForm`
-+ `/signup`
+* `/signup`
   + `SessionForm`
-+ `/user/:userId`
+* `/videos/:videoId`
+  + `VideoShow`
+  + `CommentForm`
+  + `CommentIndex`
+    + `CommentIndexItem`
+  + `SideVideosList`
+    + `SideVideosListItem`
+* `/videos/new`
+  + `VideoForm`
+* `/videos/:videoId/edit`
+  + `VideoForm`
+* `/user/:userId`
   + `ProfileComponent`
   + `VideoIndex`
     + `VideoIndexItem`
-+ `/videos/:videoId`
-  + `VideoIndexItem`
-    + `CommentIndex`
-      + `CommentIndexItem`
-+ `/videos/new`
-  + `VideoForm`
-+ `/videos/:videoId/edit`
-  + `VideoForm`
