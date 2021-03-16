@@ -4,31 +4,31 @@ TumblyTube, a Youtube clone, is an online video-sharing application that allows 
 
 ### 1. Hosting on Heroku
 
-### 2. New account creation, login, and guest/demo login (03/_/2021, _days)
+### 2. New account creation, login, and guest/demo login
   * Users can sign up, sign in, log out
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (uploading videos, comments & likes)
 
-### 3. Videos (03/_/2021, _days)
+### 3. Videos
   + Logged-in users can upload/delete videos
   + Users can watch other users' videos
   + Logged-in users can like, comment on videos
   + Preview of video on hover
 
-### 4. Likes (03/_/2021, _days)
+### 4. Likes
   + Logged-in users can toggle 'like' on videos
   + Logged-in users can toggle 'dislike' on videos
   + Like is counted and displayed on each video
 
-### 5. Comments (03/_/2021, _days)
+### 5. Comments
   + Logged-in users can write 'comments' on videos
   + Logged-in users can edit/delete their 'comments' on videos
   + Logged-in users can reply to another user's comments on videos
 
-### 7. Search Videos (03/_/2021, _days)
+### 7. Search Videos
   + Search for videos through the 'search bar'
 
-### 8. Production README (03/_/2021, _days)
+### 8. Production README
 
 ***
 
