@@ -49,11 +49,13 @@
 | column name       | data type | details                       |
 |:------------------|:---------:|:------------------------------|
 | `id`              | integer   | not null, primary key         |
+| `is_like`         | boolean   | not null                      |
 | `liker_id`        | integer   | not null, indexed, foreign key|
 | `video_id`        | integer   | not null, indexed, foreign key|
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
++ `is_like` true when liked, and false when disliked
 + index on `liker_id`
 + index on `video_id`
 + `liker_id` references `users`
