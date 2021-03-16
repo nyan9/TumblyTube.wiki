@@ -27,6 +27,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 + index on `title`
++ index on `creator_id`
 + `creator_id` references `users`
 
 ## `comments`
