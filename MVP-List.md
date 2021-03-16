@@ -5,7 +5,7 @@ TumblyTube, a Youtube clone, is an online video-sharing application that allows 
 ### 1. Hosting on Heroku
 
 ### 2. New account creation, login, and guest/demo login
-  * Users can sign up, sign in, log out
+  + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (uploading videos, comments & likes)
 
